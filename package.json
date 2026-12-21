@@ -2,6 +2,7 @@
   "name": "aisco-playwright-tests",
   "version": "1.0.0",
   "private": true,
+  $#$@#$@$@#
   "description": "E2E testlər: https://test.aisco.az",
   "scripts": {
     "test": "playwright test",
