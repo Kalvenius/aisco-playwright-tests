@@ -36,3 +36,7 @@ Ayrı fayl: `npx playwright test search`, ayrı proyekt: `npm run test:mobile`.
 SUBMIT_CONTACT=1 npx playwright test contact          # bash
 $env:SUBMIT_CONTACT=1; npx playwright test contact    # PowerShell
 ```
+
+## Qəbul meyarları üzrə testlər
+
+`npx playwright test acceptance.spec.ts` AISCO.az üzrə əsas URL, SEO, sitemap, dillər, responsivlik, əlaqə forması və HTTPS meyarlarını yoxlayır. Bu ssenarilər real müraciət göndərmir. Ətraflı nəticə `REPORT_AZ.md` faylındadır.
